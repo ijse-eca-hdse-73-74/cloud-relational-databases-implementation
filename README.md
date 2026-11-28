@@ -80,6 +80,10 @@ spring.jpa.hibernate.ddl-auto=update
 
 Validate endpoints using `curl`, Postman, or HTTPie with `Content-Type: application/json` for write requests (`POST`, `PUT`, `PATCH`), and verify persisted rows directly in PostgreSQL.
 
+View and import the pre-configured Postman collection:
+
+[![Run in Postman](https://run.pstmn.io/button.svg)](https://documenter.getpostman.com/view/34588088/2sBYPwXBdM)
+
 ---
 
 ## 🆘 Support & Communication
