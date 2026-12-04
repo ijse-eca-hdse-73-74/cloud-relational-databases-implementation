@@ -84,14 +84,5 @@ View and import the pre-configured Postman collection:
 
 [![Run in Postman](https://run.pstmn.io/button.svg)](https://documenter.getpostman.com/view/34588088/2sBYPwXBdM)
 
----
 
-## 🆘 Support & Communication
-
-If you run into build, JPA mapping, or database connectivity issues, start a thread in the official cohort Slack workspace.
-
-**Access:**
-🔗 [eca-ijse.slack.com](https://eca-ijse.slack.com)
-
----
 **Lead Architect:** Shamodha Sahan | Enterprise Cloud Architecture
