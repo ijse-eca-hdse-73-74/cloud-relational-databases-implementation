@@ -82,5 +82,6 @@ View and import the pre-configured Postman collection:
 
 [![Run in Postman](https://run.pstmn.io/button.svg)](https://documenter.getpostman.com/view/34588088/2sBYPwXBdM)
 
+---
 
 **Lead Architect:** Shamodha Sahan | Enterprise Cloud Architecture
