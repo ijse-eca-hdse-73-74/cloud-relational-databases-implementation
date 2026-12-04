@@ -58,7 +58,7 @@ docker run -e POSTGRES_PASSWORD=psql -d --name eca-postgres -p 5432:5432 postgre
 ```properties
 spring.datasource.url=jdbc:postgresql://localhost:5432/eca_db
 spring.datasource.username=postgres
-spring.datasource.password=postgres
+spring.datasource.password=psql
 spring.jpa.hibernate.ddl-auto=update
 ```
 
