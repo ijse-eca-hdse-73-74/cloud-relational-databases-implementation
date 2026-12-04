@@ -51,13 +51,7 @@ Spring Data REST exposes JPA repositories as RESTful hypermedia endpoints (defau
 
 **1. Start PostgreSQL (e.g., via Docker):**
 ```bash
-docker run -d \
-  --name pg-eca \
-  -e POSTGRES_DB=eca_db \
-  -e POSTGRES_USER=postgres \
-  -e POSTGRES_PASSWORD=postgres \
-  -p 5432:5432 \
-  postgres:18.7-alpine
+docker run -e POSTGRES_PASSWORD=psql -d --name eca-postgres -p 5432:5432 postgres:18-alpine
 ```
 
 **2. Configure database properties in `src/main/resources/application.properties`:**
